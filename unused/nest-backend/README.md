@@ -1,6 +1,6 @@
-# Boilerplate Service
+# VOICE-GUARD Backend
 
-A modern NestJS backend service with authentication, user management, document handling, and file storage capabilities.
+NestJS API for authentication, user management, document handling, and file storage.
 
 ## 🚀 Features
 
@@ -25,7 +25,7 @@ A modern NestJS backend service with authentication, user management, document h
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd boilerplate-service
+   cd backend
    ```
 
 2. **Install dependencies**
@@ -35,7 +35,7 @@ A modern NestJS backend service with authentication, user management, document h
 
 3. **Environment Setup**
    ```bash
-   cp env.example .env
+   cp .env.example .env
    ```
    
    **Quick Setup Checklist:**

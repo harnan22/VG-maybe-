@@ -106,7 +106,7 @@ The frontend uses Clerk for authentication. To integrate with your NestJS backen
 1. Ensure your backend is running and configured with Clerk
 2. The frontend automatically includes Clerk session tokens in API requests
 3. Your backend should verify these tokens using Clerk's backend SDK
-4. See the `boilerplate-service` README for backend Clerk configuration
+4. See the root `SETUP.md` and `backend/README.md` for backend Clerk configuration
 
 ## 📁 Project Structure
 
