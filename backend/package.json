@@ -1,0 +1,9 @@
+{
+  "name": "voiceguard-backend",
+  "private": true,
+  "version": "0.0.1",
+  "description": "VoiceGuard Supabase schema and backend setup files",
+  "scripts": {
+    "schema": "echo Run backend/supabase/schema.sql in the Supabase SQL Editor"
+  }
+}

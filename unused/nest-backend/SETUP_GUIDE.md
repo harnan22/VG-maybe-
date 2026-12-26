@@ -1,4 +1,4 @@
-# Boilerplate Service Setup Guide
+# VOICE-GUARD Backend Setup Guide
 
 This guide will help you set up the boilerplate service from scratch.
 
@@ -20,7 +20,7 @@ cd my-service
 npm install
 
 # 3. Copy environment file
-cp env.example .env
+cp .env.example .env
 
 # 4. Configure your environment
 # Edit .env with your database and Clerk credentials

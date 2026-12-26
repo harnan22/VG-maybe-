@@ -1,7 +1,7 @@
 {
-  "name": "boilerplate-service",
+  "name": "voice-guard-backend",
   "version": "1.0.0",
-  "description": "Boilerplate NestJS service with authentication, documents, files, users, and person profiles",
+  "description": "VOICE-GUARD NestJS API for users, documents, and files",
   "author": "",
   "private": true,
   "license": "ISC",
